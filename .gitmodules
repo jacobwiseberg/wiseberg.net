@@ -1,0 +1,3 @@
+[submodule "static/mehonat-khativa"]
+	path = static/mehonat-khativa
+	url = https://github.com/jacobwiseberg/mehonat-khativa.git

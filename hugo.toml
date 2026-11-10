@@ -4,6 +4,18 @@ languageCode = 'en-us'
 copyright = 'Jacob Wiseberg'
 summaryLength = 8
 
+[[module.mounts]]
+  source = 'static/assets'
+  target = 'static/assets'
+
+[[module.mounts]]
+  source = 'static/css'
+  target = 'static/css'
+
+[[module.mounts]]
+  source = 'static/mehonat-khativa/site'
+  target = 'static/mehonat-khativa'
+
 [outputs]
   home = ["HTML", "RSS"]
 
