@@ -1,8 +1,10 @@
 baseURL = 'https://wiseberg.net/'
 title = 'Jacob Wiseberg'
-languageCode = 'en-us'
+locale = 'en-us'
 copyright = 'Jacob Wiseberg'
 summaryLength = 8
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
 
 [[module.mounts]]
   source = 'static/assets'
@@ -15,6 +17,10 @@ summaryLength = 8
 [[module.mounts]]
   source = 'static/mehonat-khativa/site'
   target = 'static/mehonat-khativa'
+
+[[module.mounts]]
+  source = 'static/_headers'
+  target = 'static/_headers'
 
 [outputs]
   home = ["HTML", "RSS"]
